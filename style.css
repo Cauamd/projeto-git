@@ -1,0 +1,43 @@
+h1 {
+    color: brown;
+}
+
+.portugues {
+    color: aqua;
+}
+
+#espanhol {
+    color: blue;
+}
+
+.dis {
+    background-color: rgb(250, 236, 157);
+    margin: 50px;
+    padding: 60px;
+    width: 50%;
+}
+
+.dis-blue{
+    background-color: aquamarine;
+    margin: 50px;
+    padding: 60px;
+    width: 50%;
+}
+
+
+.flex{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+
+}
+
+.row{
+    background-color: rgba(250, 240, 153, 0.555); 
+    text-align: center;
+    border: transparent 1px color(srgb red green blue);
+}
+
+body {
+    background-color: rgba(250, 240, 153);
+}
